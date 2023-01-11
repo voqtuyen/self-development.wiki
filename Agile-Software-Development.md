@@ -1,4 +1,4 @@
-## Agile Methodology
+## Agile Methodologies
 ### Kanban Methodology
 TBD
 
